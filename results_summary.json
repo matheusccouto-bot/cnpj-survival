@@ -1,0 +1,5 @@
+{"usage_before_monthly": 82732, "usage_after_monthly": 427194, "monthly_limit": 5000000,
+ "runs": [
+  {"n":10000,"rate_auc":0.5269,"tfidf_auc":0.5471,"tabpfn_noname_auc":0.5716,"tabpfn_name_auc":0.5665,"tabpfn_name_logloss":0.3842,"tokens_name":14215,"tokens_noname":12000},
+  {"n":100000,"rate_auc":0.5078,"tfidf_auc":0.5888,"tabpfn_noname_auc":0.5948,"tabpfn_name_auc":0.6231,"tabpfn_name_logloss":0.3772,"tokens_name":43496,"tokens_noname":29796},
+  {"n":217879,"rate_auc":0.5158,"tfidf_auc":0.5921,"tabpfn_noname_auc":0.5949,"tabpfn_name_auc":0.6192,"tabpfn_name_logloss":0.3801,"tokens_name":136816,"tokens_noname":108139}]}

@@ -1,0 +1,29 @@
+[project]
+name = "cnpj-survival"
+version = "0.1.0"
+description = "Does a Brazilian company's name predict whether it survives five years?"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "duckdb",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "tabpfn-client>=0.11.5",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff", "ty"]
+
+[build-system]
+requires = ["uv_build"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = ["D203", "D212", "COM812", "ISC001", "CPY001"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*.py" = ["S101"]

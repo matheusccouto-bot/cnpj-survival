@@ -1,0 +1,123 @@
+{
+  "217879": {
+    "rows": 217879,
+    "baselines": {
+      "rate_cnae_uf": {
+        "auc": 0.5158,
+        "log_loss": 0.3945
+      },
+      "tfidf_name_logreg": {
+        "auc": 0.5921,
+        "log_loss": 0.3842
+      }
+    },
+    "tabpfn_with_name": {
+      "auc": 0.6192,
+      "log_loss": 0.3801,
+      "estimated_tokens": 108435,
+      "actual_tokens": 136816,
+      "seconds": 77.6,
+      "classes": [
+        0,
+        1
+      ],
+      "metadata": {
+        "test_set_num_rows": 10000,
+        "test_set_num_cols": 11,
+        "n_estimators": 4,
+        "billing_model_version": "v4",
+        "execution_mode": "standard",
+        "cache_outcome": "not_requested",
+        "task": "classification",
+        "package_version": "10.3.0",
+        "tabpfn_config": {
+          "n_estimators": 4,
+          "categorical_features_indices": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "softmax_temperature": null,
+          "average_before_softmax": null,
+          "random_state": 42,
+          "inference_config": {
+            "TRANSFORM_DATES": false,
+            "TRANSFORM_TEXT": false
+          },
+          "inference_precision": "auto",
+          "presets": null,
+          "group_col": null,
+          "ignore_pretraining_limits": true,
+          "n_preprocessing_jobs": 4,
+          "fit_mode": "fit_preprocessors",
+          "device": [
+            "cuda:0"
+          ],
+          "memory_saving_mode": true,
+          "model_path": "/app/tabpfn_models/tabpfn-v4-20261116.safetensors",
+          "balance_probabilities": false
+        },
+        "classes": [
+          0,
+          1
+        ],
+        "top_k": null
+      }
+    },
+    "tabpfn_without_name": {
+      "auc": 0.5949,
+      "log_loss": 0.3815,
+      "estimated_tokens": 108139,
+      "actual_tokens": 108139,
+      "seconds": 14.8,
+      "classes": [
+        0,
+        1
+      ],
+      "metadata": {
+        "test_set_num_rows": 10000,
+        "test_set_num_cols": 6,
+        "n_estimators": 4,
+        "billing_model_version": "v4",
+        "execution_mode": "standard",
+        "cache_outcome": "not_requested",
+        "task": "classification",
+        "package_version": "10.3.0",
+        "tabpfn_config": {
+          "n_estimators": 4,
+          "categorical_features_indices": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "softmax_temperature": null,
+          "average_before_softmax": null,
+          "random_state": 42,
+          "inference_config": {
+            "TRANSFORM_DATES": false,
+            "TRANSFORM_TEXT": false
+          },
+          "inference_precision": "auto",
+          "presets": null,
+          "group_col": null,
+          "ignore_pretraining_limits": true,
+          "n_preprocessing_jobs": 4,
+          "fit_mode": "fit_preprocessors",
+          "device": [
+            "cuda:0"
+          ],
+          "memory_saving_mode": true,
+          "model_path": "/app/tabpfn_models/tabpfn-v4-20261116.safetensors",
+          "balance_probabilities": false
+        },
+        "classes": [
+          0,
+          1
+        ],
+        "top_k": null
+      }
+    }
+  }
+}
